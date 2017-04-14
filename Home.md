@@ -6,7 +6,7 @@ This extension provides the process and the tooling for Dataflow configuration o
 | AIP 7.3.x    | Yes       | Use Process#1, iterative approach from the .log.secondary |
 | AIP 8.0.x    | *Yes*     | Use Process#2, approach in one go                         |
 | AIP 8.1.x    | *Yes*     | Use Process#2, approach in one go                         |
-| AIP 8.2.x    | Yes       | Use Process#2, approach in one go                         |
+| AIP 8.2.x    | `Yes`     | Use Process#2, approach in one go                         |
 
 *Yes* ==> some early versions require a patch to run correctly, see folder [1. Patches for 8.x]
 
