@@ -28,9 +28,9 @@ It is distributed as an extension, published on the **Labs** NuGet server.
 1. WwSEs-HowtoindustrializeDataflowblackboxcreationandcleanSecurityAnalyzer.log.secondaryonAIP7.3.x.pdf
 1. WwSEs-HowtoreadSecurityAnalyzerinonego.pdf
 1. WwSEs-ArchitecturereviewforDataflowanalysis.pdf
-1. WwSEs-Dataflowconfigurations.pdf
+1. WwSEs-Dataflowconfigurations.pdf                  --> the page that present the blackbox available in folders 5. and 6.
 1. WwSEs-DataflowTKB.pdf
-1. WwSEs-SampleDataflowanalysisLogbook-Shopizer.pdf
+1. WwSEs-SampleDataflowanalysisLogbook-Shopizer.pdf    --> sample analysis log book for Shopized Dataflow analysis.
 
 ## Content of [1. Patches for 8.x]
 1. 8.0.1.01 (HF01 for 8.0.1 and 8.0.2)
@@ -38,11 +38,11 @@ It is distributed as an extension, published on the **Labs** NuGet server.
 1. 8.1.0.05 (HF05 for 8.1.0)
 
 ## Content of [3. LINQPad Queries]
-1. 1.Clean.log.secondary.linq           for AIP 7.3.x mostly (Process#1).
-1. 1bis. AllNoImplementationFound.linq  for AIP 8.0+, Process#2
+1. 1.Clean.log.secondary.linq           -->   for AIP 7.3.x mostly (Process#1).
+1. 1bis. AllNoImplementationFound.linq  -->   for AIP 8.0+, Process#2
 1. 1old.Clean.log.secondary OLD.linq
-1. 2.GenerateBlackboxXMLfromCSV.linq    for all AIP versions. Process#1 & Process#2.
-1. 8.0.0ExploreCASTILwithC#.linq        a grasp of the CASTIL API. undocumented.
+1. 2.GenerateBlackboxXMLfromCSV.linq    -->   for all AIP versions. Process#1 & Process#2.
+1. 8.0.0ExploreCASTILwithC#.linq        -->   a grasp of the CASTIL API. undocumented.
 
 ## Content of [4. SQL external]
 1. External_Java.SQL
