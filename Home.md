@@ -21,18 +21,18 @@ It is distributed as an extension, published on the Labs NuGet server.
 
 # Content of this extension
 ## Content of [0. Documentation]
-### WwSEs-HowtoindustrializeDataflowblackboxcreationforAIP8.x.pdf
-### WwSEs-HowtoindustrializeDataflowblackboxcreationandcleanSecurityAnalyzer.log.secondaryonAIP7.3.x.pdf
-### WwSEs-HowtoreadSecurityAnalyzerinonego.pdf
-### WwSEs-ArchitecturereviewforDataflowanalysis.pdf
-### WwSEs-Dataflowconfigurations.pdf
-### WwSEs-DataflowTKB.pdf
-### WwSEs-SampleDataflowanalysisLogbook-Shopizer.pdf
+1. WwSEs-HowtoindustrializeDataflowblackboxcreationforAIP8.x.pdf
+1. WwSEs-HowtoindustrializeDataflowblackboxcreationandcleanSecurityAnalyzer.log.secondaryonAIP7.3.x.pdf
+1. WwSEs-HowtoreadSecurityAnalyzerinonego.pdf
+1. WwSEs-ArchitecturereviewforDataflowanalysis.pdf
+1. WwSEs-Dataflowconfigurations.pdf
+1. WwSEs-DataflowTKB.pdf
+1. WwSEs-SampleDataflowanalysisLogbook-Shopizer.pdf
 
-1. Content of [1. Patches for 8.x]
-2. 8.0.1.01 (HF01 for 8.0.1 and 8.0.2)
-2. 8.0.1.06 (HF06  for 8.0.1)
-2. 8.1.0.05 (HF05 for 8.1.0)
+## Content of [1. Patches for 8.x]
+1. 8.0.1.01 (HF01 for 8.0.1 and 8.0.2)
+1. 8.0.1.06 (HF06  for 8.0.1)
+1. 8.1.0.05 (HF05 for 8.1.0)
 
 1. Content of [3. LINQPad Queries]
 2. 1.Clean.log.secondary.linq           for AIP 7.3.x mostly (Process#1).
