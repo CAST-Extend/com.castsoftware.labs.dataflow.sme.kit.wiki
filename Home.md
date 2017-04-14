@@ -1,14 +1,13 @@
 This extension provides the process and the tooling for Dataflow configuration on JEE and .NET Dataflow analysis in AIP.
 
 # Supported AIP Versions 
-
 | AIP version    | supported | comment |
-| -------------- |:---------:|         |
+| -------------- |:---------:|---------|
 | AIP 7.3.x      | Yes       | Use Process#1, iterative approach from the .log.secondary |
-| AIP 8.0.x      | Yes*      | Use Process#2, approach in one go |
-| AIP 8.1.x      | Yes*      | Use Process#2, approach in one go |
+| AIP 8.0.x      | *Yes*     | Use Process#2, approach in one go |
+| AIP 8.1.x      | *Yes*     | Use Process#2, approach in one go |
 | AIP 8.2.x      | Yes       | Use Process#2, approach in one go |
-\* = some early versions require a patch, see folder [1. Patches for 8.x]
+*Yes* ==> some early versions require a patch to run correctly, see folder [1. Patches for 8.x]
 
 # Introduction
 This is the home page for **Dataflow SME kit**, a package containing material aimed to industrialize the required Dataflow configuration for **CAST AIP User Input check Dataflow Analysis**.
