@@ -3,6 +3,7 @@ This extension provides the process and the tooling for Dataflow configuration o
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
 | ------------ |:---------:|-----------------------------------------------------------|
+| AIP 8.3.3+   | `Yes`     | Use Process#3, automated BBing of external methods        |
 | AIP 8.2.x    | `Yes`     | Use Process#2, approach in one go                         |
 | AIP 8.1.x    | *Yes*     | Use Process#2, approach in one go                         |
 | AIP 8.0.x    | *Yes*     | Use Process#2, approach in one go                         |
