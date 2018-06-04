@@ -1,4 +1,4 @@
-This extension provides the process and the tooling for Dataflow configuration on JEE and .NET Dataflow analysis in AIP.
+This extension provides the process and the tooling for Dataflow configuration on JEE and .NET analysis in AIP.
 
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
