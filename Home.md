@@ -54,6 +54,7 @@ It is distributed as an extension, published on the **Labs** NuGet server.
 1. 1old.Clean.log.secondary OLD.linq
 1. 2.GenerateBlackboxXMLfromCSV.linq    -->   for all AIP versions. Process#1 & Process#2.
 1. 8.0.0ExploreCASTILwithC#.linq        -->   a grasp of the CASTIL API. undocumented.
+1. 4.Review on-the-fly BBing decisons from SecurityAnalyzer.log.linq   --> list the decisions made by DFrunner
 
 ## Content of [4. SQL external]
 1. External_Java.SQL
@@ -71,3 +72,13 @@ several blackbox files for JEE applications.
 1. WwSEs-SampleDataflowanalysisLogbook-SDF_JEE_TRAIN.pdf  --> analysis logbook (configuration steps) for this exercise
 1. WwSEs-SampleDataflowanalysisLogbook-Shopizer.pdf       --> sample analysis log book for Shopized (JEE) Dataflow analysis.
 1. WwSEs-SampleDataflowanalysisLogbook-RecipePortal.pdf   --> sample analysis log book for Recipe Portal (.NET) Dataflow analysis.
+
+## Release Notes
+
+## Version 3.0.0 Release Notes
+* First release for 8.3.3+
+
+## Version 3.0.1 Release Notes
+* Updates in 3 pages, delivered as .pdf suffixed by -UPDATED
+* Documentation on how run DataflowRunner in BAT script (see Process page in pdf above)
+* New LINQPad script (4. ) to list the decisions made by the DataflowRunner
