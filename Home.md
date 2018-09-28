@@ -82,3 +82,6 @@ several blackbox files for JEE applications.
 * Updates in 3 pages, delivered as .pdf suffixed by -UPDATED
 * Documentation on how run DataflowRunner in BAT script (see Process page in pdf above)
 * New LINQPad script (4. ) to list the decisions made by the DataflowRunner
+
+## Version 3.0.2 Release Notes
+* Updates in 6 pages, delivered as .pdf suffixed by -UPDATED
