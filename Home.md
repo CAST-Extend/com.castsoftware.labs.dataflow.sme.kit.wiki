@@ -85,3 +85,8 @@ several blackbox files for JEE applications.
 
 ## Version 3.0.2 Release Notes
 * Updates in 6 pages, delivered as .pdf suffixed by -UPDATED
+
+## Version 3.1.0 Release Notes
+* PLACEHOLDER for next version, in preparation
+* Updates in X pages, delivered as .pdf suffixed by -UPDATED
+* Extension point after_snapshot, to generate a report
