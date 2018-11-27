@@ -3,14 +3,14 @@
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
-This extension provides **the process and the tooling** for Dataflow configuration on JEE and .NET analysis in AIP.
+This extension provides **the process and the documentation** for Dataflow configuration on JEE and .NET analysis in AIP.
 Newest versions of AIP - 8.3.3 and above - are highly recommended.
 
 # Supported AIP Versions 
-| AIP version  | supported | comment                                                   |
-| ------------ |:---------:|-----------------------------------------------------------|
-| **AIP 8.3.3+**  | `Yes`     | Use Process#3, automated BBing of external methods        |
-| AIP 8.2.x    | `Yes`        | Use Process#2, approach in one go                         |
+| AIP version       | supported | comment                                                   |
+| ----------------- |:---------:|-----------------------------------------------------------|
+| **AIP 8.3.3+**    | `Yes`     | Use Process#3, automated blackboxing of external methods  |
+| AIP 8.2.x         | `Yes`     | Use Process#2, approach in one go                         |
 | _AIP 8.1.x_ (EOM) | *Yes*     | Use Process#2, approach in one go                         |
 | _AIP 8.0.x_ (EOM) | *Yes*     | Use Process#2, approach in one go                         |
 | _AIP 7.3.x_ (EOM) | Yes       | Use Process#1, iterative approach from the .log.secondary |
