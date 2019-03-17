@@ -83,13 +83,14 @@ several blackbox files for JEE applications.
 * Documentation on how run DataflowRunner in BAT script (see Process page in pdf above)
 * New LINQPad script (4. ) to list the decisions made by the DataflowRunner
 
-## Version 3.0.2 Release Notes
-* Updates in 6 pages, delivered as .pdf suffixed by -UPDATED
+## Version 3.0.2 Release Notes     
+* Updates in **6 pages**, delivered as .pdf suffixed by -UPDATED     
 
-## Version 3.0.3 Release Notes
-* Updates in x pages, delivered as .pdf suffixed by -UPDATED
+## Version 3.0.3 Release Notes     
+* Updates in **7 pages**, delivered as .pdf suffixed by -UPDATED      
+* This release describes AIp 8.3.x up to 8.3.10. With 8.3.11, the log will move to another location.    
 
 ## Version 3.1.0 Release Notes
-* PLACEHOLDER for next version, in preparation
-* Updates in X pages, delivered as .pdf suffixed by -UPDATED
-* Extension point after_snapshot, to generate a report
+* PLACEHOLDER for next version, in preparation     
+* Updates in X pages, delivered as .pdf suffixed by -UPDATED     
+* Extension point after_snapshot, to generate a report of the main items found in SecurityAnalyzer_xxxx.log      
