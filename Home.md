@@ -88,9 +88,18 @@ several blackbox files for JEE applications.
 
 ## Version 3.0.3 Release Notes     
 * Updates in **7 pages**, delivered as .pdf suffixed by -UPDATED      
-* This release describes AIp 8.3.x up to 8.3.10. With 8.3.11, the log will move to another location.    
+* This release describes AIP 8.3.x up to 8.3.10. With 8.3.11, the log will move to another location.    
 
-## Version 3.1.0 Release Notes
+## Version 3.1.0 Release Notes 
+* Updates in X pages, delivered as .pdf suffixed by -UPDATED       
+
+## Version 3.1.1 Release Notes
+* Updates in 6 pages, delivered as .pdf suffixed by -UPDATED     
+* New article : 6. Sanitization and Co - how to protect from injection flaws and how to define them in AIP     
+* New article : 6bis. Default sanitization configuration     
+* This release describes AIP 8.3.x up to *8.3.16*.     
+
+## Version 3.2.0 Release Notes
 * PLACEHOLDER for next version, in preparation     
-* Updates in X pages, delivered as .pdf suffixed by -UPDATED     
+* Updates in 6 pages, delivered as .pdf suffixed by -UPDATED       
 * Extension point after_snapshot, to generate a report of the main items found in SecurityAnalyzer_xxxx.log      
