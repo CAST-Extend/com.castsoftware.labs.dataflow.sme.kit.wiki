@@ -99,7 +99,12 @@ several blackbox files for JEE applications.
 * New article : 6bis. Default sanitization configuration     
 * This release describes AIP 8.3.x up to *8.3.16*.     
 
-## Version 3.2.0 Release Notes
-* PLACEHOLDER for next version, in preparation     
-* Updates in 6 pages, delivered as .pdf suffixed by -UPDATED       
+## Version 3.2.0 Release Notes (in preparation )
+* Updates in X pages, delivered as .pdf suffixed by -UPDATED    
+* New article : 9. How to speed up DataflowRunner step
+* This release describes AIP 8.3.x up to *8.3.12*.     
+
+
+
+Upside - Backlog for next releases 
 * Extension point after_snapshot, to generate a report of the main items found in SecurityAnalyzer_xxxx.log      
